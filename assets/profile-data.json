@@ -1,11 +1,16 @@
 {
   "user": "arpitkjaiswal",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "sources": [
     "https://github.com/arpitkjaiswal?page=1&tab=repositories",
     "https://github.com/users/arpitkjaiswal/contributions"
   ],
   "repositories": [
+    {
+      "name": "optics-framework",
+      "language": "Python",
+      "fork": true
+    },
     {
       "name": "arpitkjaiswal",
       "language": "HTML",
@@ -2255,6 +2260,16 @@
     },
     {
       "date": "2026-12-01",
+      "level": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-12-02",
+      "level": 1,
+      "count": 2
+    },
+    {
+      "date": "2026-12-03",
       "level": 0,
       "count": 0
     }
