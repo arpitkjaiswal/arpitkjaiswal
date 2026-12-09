@@ -1,6 +1,6 @@
 {
   "user": "arpitkjaiswal",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "width": 1800,
   "height": 2080,
   "nodes": [
@@ -2251,7 +2251,7 @@
     "tools": 23,
     "nodes": 82,
     "connections": 117,
-    "forksExcluded": 37
+    "forksExcluded": 38
   },
   "methodology": "Public non-fork repositories only. Areas are curated. Language links use GitHub metadata; tool links use reviewed project documentation. Connections do not imply dependencies between repositories. Motion is decorative."
 }

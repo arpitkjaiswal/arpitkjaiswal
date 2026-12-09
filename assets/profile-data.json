@@ -1,6 +1,6 @@
 {
   "user": "arpitkjaiswal",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "sources": [
     "https://github.com/arpitkjaiswal?page=1&tab=repositories",
     "https://github.com/users/arpitkjaiswal/contributions"
@@ -425,6 +425,11 @@
       "name": "OOPS",
       "language": "Java",
       "fork": false
+    },
+    {
+      "name": "Low-Level-Design",
+      "language": "Java",
+      "fork": true
     },
     {
       "name": "StriversGraphSeries",
@@ -2270,8 +2275,13 @@
     },
     {
       "date": "2026-12-08",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 1
+    },
+    {
+      "date": "2026-12-09",
+      "level": 1,
+      "count": 1
     }
   ]
 }
