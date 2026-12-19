@@ -64,21 +64,21 @@ text{font-family:system-ui,-apple-system,Segoe UI,sans-serif;fill:#edf3f8}
 <path data-edge="edge-34" d="M773.63 1233.94C854.51 1122.62 560.28 1158.83 314.28 1230.39" stroke="#e99ab7" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
 <path data-edge="edge-35" d="M773.63 1233.94C854.51 1122.62 546.64 1042.34 290.76 1029.56" stroke="#e99ab7" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
 <path data-edge="edge-36" d="M773.63 1233.94C854.51 1122.62 571.82 927.81 334.18 832.08" stroke="#e99ab7" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
-<path data-edge="edge-37" d="M773.63 1233.94C854.51 1122.62 635.68 824.83 444.27 654.53" stroke="#a5d68b" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
-<path data-edge="edge-38" d="M773.63 1233.94C854.51 1122.62 663.35 796.99 491.99 606.54" stroke="#a5d68b" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
-<path data-edge="edge-39" d="M773.63 1233.94C854.51 1122.62 727.07 751.34 601.85 527.83" stroke="#a5d68b" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
-<path data-edge="edge-40" d="M773.63 1233.94C854.51 1122.62 762.33 734.09 662.63 498.08" stroke="#a5d68b" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
-<path data-edge="edge-41" d="M773.63 1233.94C854.51 1122.62 799.28 720.84 726.34 475.24" stroke="#a5d68b" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
-<path data-edge="edge-42" d="M900 1060C900.00 1060.00 781.40 1098.54 695.52 1126.44" stroke="#86f7cf" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
-<path data-edge="edge-43" d="M695.52 1126.44C826.39 1083.92 919.63 706.75 933.84 450.94" stroke="#b5a0ff" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
-<path data-edge="edge-44" d="M695.52 1126.44C826.39 1083.92 1069.47 749.43 1192.19 524.53" stroke="#b5a0ff" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
-<path data-edge="edge-45" d="M695.52 1126.44C826.39 1083.92 1133.69 794.37 1302.92 602.01" stroke="#b5a0ff" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
-<path data-edge="edge-46" d="M695.52 1126.44C826.39 1083.92 1186.45 852.34 1393.88 701.97" stroke="#b5a0ff" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
-<path data-edge="edge-47" d="M695.52 1126.44C826.39 1083.92 1253.14 1038.40 1508.86 1022.76" stroke="#86f7cf" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
-<path data-edge="edge-48" d="M695.52 1126.44C826.39 1083.92 1239.72 1158.83 1485.72 1230.39" stroke="#e8bc85" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
-<path data-edge="edge-49" d="M695.52 1126.44C826.39 1083.92 1188.75 1264.44 1397.84 1412.49" stroke="#e8bc85" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
-<path data-edge="edge-50" d="M695.52 1126.44C826.39 1083.92 1164.32 1295.17 1355.73 1465.47" stroke="#e8bc85" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
-<path data-edge="edge-51" d="M695.52 1126.44C826.39 1083.92 590.38 1231.20 366.17 1355.18" stroke="#e99ab7" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
+<path data-edge="edge-37" d="M773.63 1233.94C854.51 1122.62 663.35 796.99 491.99 606.54" stroke="#a5d68b" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
+<path data-edge="edge-38" d="M773.63 1233.94C854.51 1122.62 727.07 751.34 601.85 527.83" stroke="#a5d68b" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
+<path data-edge="edge-39" d="M773.63 1233.94C854.51 1122.62 762.33 734.09 662.63 498.08" stroke="#a5d68b" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
+<path data-edge="edge-40" d="M773.63 1233.94C854.51 1122.62 799.28 720.84 726.34 475.24" stroke="#a5d68b" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
+<path data-edge="edge-41" d="M900 1060C900.00 1060.00 781.40 1098.54 695.52 1126.44" stroke="#86f7cf" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
+<path data-edge="edge-42" d="M695.52 1126.44C826.39 1083.92 919.63 706.75 933.84 450.94" stroke="#b5a0ff" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
+<path data-edge="edge-43" d="M695.52 1126.44C826.39 1083.92 1069.47 749.43 1192.19 524.53" stroke="#b5a0ff" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
+<path data-edge="edge-44" d="M695.52 1126.44C826.39 1083.92 1133.69 794.37 1302.92 602.01" stroke="#b5a0ff" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
+<path data-edge="edge-45" d="M695.52 1126.44C826.39 1083.92 1186.45 852.34 1393.88 701.97" stroke="#b5a0ff" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
+<path data-edge="edge-46" d="M695.52 1126.44C826.39 1083.92 1253.14 1038.40 1508.86 1022.76" stroke="#86f7cf" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
+<path data-edge="edge-47" d="M695.52 1126.44C826.39 1083.92 1239.72 1158.83 1485.72 1230.39" stroke="#e8bc85" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
+<path data-edge="edge-48" d="M695.52 1126.44C826.39 1083.92 1188.75 1264.44 1397.84 1412.49" stroke="#e8bc85" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
+<path data-edge="edge-49" d="M695.52 1126.44C826.39 1083.92 1164.32 1295.17 1355.73 1465.47" stroke="#e8bc85" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
+<path data-edge="edge-50" d="M695.52 1126.44C826.39 1083.92 590.38 1231.20 366.17 1355.18" stroke="#e99ab7" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
+<path data-edge="edge-51" d="M695.52 1126.44C826.39 1083.92 635.68 824.83 444.27 654.53" stroke="#a5d68b" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
 <path data-edge="edge-52" d="M695.52 1126.44C826.39 1083.92 693.94 772.40 544.73 564.13" stroke="#a5d68b" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
 <path data-edge="edge-53" d="M900 1060C900.00 1060.00 781.40 1021.46 695.52 993.56" stroke="#86f7cf" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
 <path data-edge="edge-54" d="M695.52 993.56C826.39 1036.08 958.64 711.10 1001.1 458.44" stroke="#b5a0ff" stroke-opacity=".35" stroke-width="1.3" fill="none"/>
@@ -152,9 +152,9 @@ text{font-family:system-ui,-apple-system,Segoe UI,sans-serif;fill:#edf3f8}
 <circle r="3.5" fill="#86f7cf" opacity=".9" class="motion"><animateMotion path="M1026.37 1233.94C945.49 1122.62 1239.72 961.17 1485.72 889.61" dur="11s" begin="-3s" repeatCount="indefinite"/></circle>
 <circle r="3.5" fill="#7ab7ef" opacity=".9" class="motion"><animateMotion path="M1026.37 1233.94C945.49 1122.62 880.37 1413.25 866.16 1669.06" dur="12s" begin="-4s" repeatCount="indefinite"/></circle>
 <circle r="3.5" fill="#e99ab7" opacity=".9" class="motion"><animateMotion path="M773.63 1233.94C854.51 1122.62 762.33 1385.91 662.63 1621.92" dur="13s" begin="-5s" repeatCount="indefinite"/></circle>
-<circle r="3.5" fill="#a5d68b" opacity=".9" class="motion"><animateMotion path="M773.63 1233.94C854.51 1122.62 635.68 824.83 444.27 654.53" dur="14s" begin="-6s" repeatCount="indefinite"/></circle>
-<circle r="3.5" fill="#b5a0ff" opacity=".9" class="motion"><animateMotion path="M695.52 1126.44C826.39 1083.92 919.63 706.75 933.84 450.94" dur="8s" begin="-7s" repeatCount="indefinite"/></circle>
-<circle r="3.5" fill="#e8bc85" opacity=".9" class="motion"><animateMotion path="M695.52 1126.44C826.39 1083.92 1239.72 1158.83 1485.72 1230.39" dur="9s" begin="-8s" repeatCount="indefinite"/></circle>
+<circle r="3.5" fill="#a5d68b" opacity=".9" class="motion"><animateMotion path="M773.63 1233.94C854.51 1122.62 663.35 796.99 491.99 606.54" dur="14s" begin="-6s" repeatCount="indefinite"/></circle>
+<circle r="3.5" fill="#b5a0ff" opacity=".9" class="motion"><animateMotion path="M695.52 1126.44C826.39 1083.92 1069.47 749.43 1192.19 524.53" dur="8s" begin="-7s" repeatCount="indefinite"/></circle>
+<circle r="3.5" fill="#e8bc85" opacity=".9" class="motion"><animateMotion path="M695.52 1126.44C826.39 1083.92 1188.75 1264.44 1397.84 1412.49" dur="9s" begin="-8s" repeatCount="indefinite"/></circle>
 <circle r="3.5" fill="#b5a0ff" opacity=".9" class="motion"><animateMotion path="M695.52 993.56C826.39 1036.08 958.64 711.10 1001.1 458.44" dur="10s" begin="-9s" repeatCount="indefinite"/></circle>
 <circle r="3.5" fill="#b5a0ff" opacity=".9" class="motion"><animateMotion path="M932.75 661.34C911.79 916.48 958.64 711.10 1001.1 458.44" dur="11s" begin="-10s" repeatCount="indefinite"/></circle>
 <circle r="3.5" fill="#b5a0ff" opacity=".9" class="motion"><animateMotion path="M1213.7 811.83C1012.93 970.66 919.63 706.75 933.84 450.94" dur="12s" begin="-0s" repeatCount="indefinite"/></circle>
@@ -437,6 +437,6 @@ text{font-family:system-ui,-apple-system,Segoe UI,sans-serif;fill:#edf3f8}
 <text x="48" y="1988" font-size="14" class="mono mint">INNER / PRIMARY LANGUAGES</text>
 <text x="620" y="1988" font-size="14" class="mono violet">MIDDLE / DOCUMENTED TOOLS</text>
 <text x="1240" y="1988" font-size="14" class="mono muted">OUTER / REPOSITORIES BY AREA</text>
-<text x="48" y="2026" font-size="14" class="muted">38 forks excluded · snapshot 2026-12-18 UTC · areas curated · signals decorative</text>
+<text x="48" y="2026" font-size="14" class="muted">38 forks excluded · snapshot 2026-12-19 UTC · areas curated · signals decorative</text>
 <text x="48" y="2052" font-size="13" class="muted">Connections show shared languages or documented tool use, not dependencies between repositories.</text>
 </svg>

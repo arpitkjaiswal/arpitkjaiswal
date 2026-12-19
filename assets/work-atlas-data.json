@@ -1,6 +1,6 @@
 {
   "user": "arpitkjaiswal",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "width": 1800,
   "height": 2080,
   "nodes": [
@@ -627,7 +627,7 @@
       "group": "other",
       "area": "OTHER EXPLORATIONS",
       "color": "#a5d68b",
-      "language": null,
+      "language": "Python",
       "url": "https://github.com/arpitkjaiswal/FaultLens"
     },
     {
@@ -1371,22 +1371,12 @@
     },
     {
       "source": "language:No language detected",
-      "target": "repo:FaultLens",
-      "kind": "language",
-      "color": "#a5d68b",
-      "evidence": "GitHub-detected primary language",
-      "url": "https://github.com/arpitkjaiswal/FaultLens",
-      "id": "edge-37",
-      "path": "M773.63 1233.94C854.51 1122.62 635.68 824.83 444.27 654.53"
-    },
-    {
-      "source": "language:No language detected",
       "target": "repo:flagsmith",
       "kind": "language",
       "color": "#a5d68b",
       "evidence": "GitHub-detected primary language",
       "url": "https://github.com/arpitkjaiswal/flagsmith",
-      "id": "edge-38",
+      "id": "edge-37",
       "path": "M773.63 1233.94C854.51 1122.62 663.35 796.99 491.99 606.54"
     },
     {
@@ -1396,7 +1386,7 @@
       "color": "#a5d68b",
       "evidence": "GitHub-detected primary language",
       "url": "https://github.com/arpitkjaiswal/GSOC_Practise",
-      "id": "edge-39",
+      "id": "edge-38",
       "path": "M773.63 1233.94C854.51 1122.62 727.07 751.34 601.85 527.83"
     },
     {
@@ -1406,7 +1396,7 @@
       "color": "#a5d68b",
       "evidence": "GitHub-detected primary language",
       "url": "https://github.com/arpitkjaiswal/H2Shackathon",
-      "id": "edge-40",
+      "id": "edge-39",
       "path": "M773.63 1233.94C854.51 1122.62 762.33 734.09 662.63 498.08"
     },
     {
@@ -1416,7 +1406,7 @@
       "color": "#a5d68b",
       "evidence": "GitHub-detected primary language",
       "url": "https://github.com/arpitkjaiswal/SentriX",
-      "id": "edge-41",
+      "id": "edge-40",
       "path": "M773.63 1233.94C854.51 1122.62 799.28 720.84 726.34 475.24"
     },
     {
@@ -1424,7 +1414,7 @@
       "target": "language:Python",
       "kind": "portfolio",
       "color": "#86f7cf",
-      "id": "edge-42",
+      "id": "edge-41",
       "path": "M900 1060C900.00 1060.00 781.40 1098.54 695.52 1126.44"
     },
     {
@@ -1434,7 +1424,7 @@
       "color": "#b5a0ff",
       "evidence": "GitHub-detected primary language",
       "url": "https://github.com/arpitkjaiswal/AI_Candidate_Ranking_System",
-      "id": "edge-43",
+      "id": "edge-42",
       "path": "M695.52 1126.44C826.39 1083.92 919.63 706.75 933.84 450.94"
     },
     {
@@ -1444,7 +1434,7 @@
       "color": "#b5a0ff",
       "evidence": "GitHub-detected primary language",
       "url": "https://github.com/arpitkjaiswal/DocumentAnalyser",
-      "id": "edge-44",
+      "id": "edge-43",
       "path": "M695.52 1126.44C826.39 1083.92 1069.47 749.43 1192.19 524.53"
     },
     {
@@ -1454,7 +1444,7 @@
       "color": "#b5a0ff",
       "evidence": "GitHub-detected primary language",
       "url": "https://github.com/arpitkjaiswal/LEXA",
-      "id": "edge-45",
+      "id": "edge-44",
       "path": "M695.52 1126.44C826.39 1083.92 1133.69 794.37 1302.92 602.01"
     },
     {
@@ -1464,7 +1454,7 @@
       "color": "#b5a0ff",
       "evidence": "GitHub-detected primary language",
       "url": "https://github.com/arpitkjaiswal/TerraMind",
-      "id": "edge-46",
+      "id": "edge-45",
       "path": "M695.52 1126.44C826.39 1083.92 1186.45 852.34 1393.88 701.97"
     },
     {
@@ -1474,7 +1464,7 @@
       "color": "#86f7cf",
       "evidence": "GitHub-detected primary language",
       "url": "https://github.com/arpitkjaiswal/DevOS-AI-Software-Engineering-Agent",
-      "id": "edge-47",
+      "id": "edge-46",
       "path": "M695.52 1126.44C826.39 1083.92 1253.14 1038.40 1508.86 1022.76"
     },
     {
@@ -1484,7 +1474,7 @@
       "color": "#e8bc85",
       "evidence": "GitHub-detected primary language",
       "url": "https://github.com/arpitkjaiswal/AegisVault",
-      "id": "edge-48",
+      "id": "edge-47",
       "path": "M695.52 1126.44C826.39 1083.92 1239.72 1158.83 1485.72 1230.39"
     },
     {
@@ -1494,7 +1484,7 @@
       "color": "#e8bc85",
       "evidence": "GitHub-detected primary language",
       "url": "https://github.com/arpitkjaiswal/URLShortener",
-      "id": "edge-49",
+      "id": "edge-48",
       "path": "M695.52 1126.44C826.39 1083.92 1188.75 1264.44 1397.84 1412.49"
     },
     {
@@ -1504,7 +1494,7 @@
       "color": "#e8bc85",
       "evidence": "GitHub-detected primary language",
       "url": "https://github.com/arpitkjaiswal/veildb",
-      "id": "edge-50",
+      "id": "edge-49",
       "path": "M695.52 1126.44C826.39 1083.92 1164.32 1295.17 1355.73 1465.47"
     },
     {
@@ -1514,8 +1504,18 @@
       "color": "#e99ab7",
       "evidence": "GitHub-detected primary language",
       "url": "https://github.com/arpitkjaiswal/IS_LAB",
-      "id": "edge-51",
+      "id": "edge-50",
       "path": "M695.52 1126.44C826.39 1083.92 590.38 1231.20 366.17 1355.18"
+    },
+    {
+      "source": "language:Python",
+      "target": "repo:FaultLens",
+      "kind": "language",
+      "color": "#a5d68b",
+      "evidence": "GitHub-detected primary language",
+      "url": "https://github.com/arpitkjaiswal/FaultLens",
+      "id": "edge-51",
+      "path": "M695.52 1126.44C826.39 1083.92 635.68 824.83 444.27 654.53"
     },
     {
       "source": "language:Python",
